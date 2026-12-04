@@ -1,18 +1,18 @@
 {
   "28": {
-    "version": "28-ea+26",
+    "version": "28-ea+27",
     "arches": {
       "amd64": {
-        "url": "https://download.java.net/java/early_access/jdk28/26/GPL/openjdk-28-ea+26_linux-x64_bin.tar.gz",
-        "sha256": "6f8e6ab917f233ae3a880a6b6cb8a68489fcbce4778f322682b590871304147d"
+        "url": "https://download.java.net/java/early_access/jdk28/27/GPL/openjdk-28-ea+27_linux-x64_bin.tar.gz",
+        "sha256": "f3b49503e055cc9607ea0204ddf822a0f83a3c552b253c0bb2250d42239217c3"
       },
       "arm64v8": {
-        "url": "https://download.java.net/java/early_access/jdk28/26/GPL/openjdk-28-ea+26_linux-aarch64_bin.tar.gz",
-        "sha256": "fa7e3ae733d48156fb94880a17731b3799b845961f371da75817b2a9d42ad63a"
+        "url": "https://download.java.net/java/early_access/jdk28/27/GPL/openjdk-28-ea+27_linux-aarch64_bin.tar.gz",
+        "sha256": "62a878d0bebddab0c58ccc1f37971b39668e628651ca39b62b844655ff450eb2"
       },
       "windows-amd64": {
-        "url": "https://download.java.net/java/early_access/jdk28/26/GPL/openjdk-28-ea+26_windows-x64_bin.zip",
-        "sha256": "ea4748c950c4d0d16bdb5044ab6a334f558c60ca19a479f6a761e261d7f6e147"
+        "url": "https://download.java.net/java/early_access/jdk28/27/GPL/openjdk-28-ea+27_windows-x64_bin.zip",
+        "sha256": "2005a92b1366dcccd9eca11a37a00b620aca60f64e52bb3a97421ed145829109"
       }
     },
     "variants": [

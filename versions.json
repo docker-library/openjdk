@@ -27,5 +27,34 @@
       "windows/nanoserver-ltsc2025",
       "windows/nanoserver-ltsc2022"
     ]
+  },
+  "29": {
+    "version": "29-ea+1",
+    "arches": {
+      "amd64": {
+        "url": "https://download.java.net/java/early_access/jdk29/1/GPL/openjdk-29-ea+1_linux-x64_bin.tar.gz",
+        "sha256": "bc1c50e428f42f0547b8d5f9d7622d6ec9090a36f46af3bebf9d60dde4e0f193"
+      },
+      "arm64v8": {
+        "url": "https://download.java.net/java/early_access/jdk29/1/GPL/openjdk-29-ea+1_linux-aarch64_bin.tar.gz",
+        "sha256": "83adba45eda7ed133ef1214d9651ab4b01ff82cc3b87f7d7d892358945baefab"
+      },
+      "windows-amd64": {
+        "url": "https://download.java.net/java/early_access/jdk29/1/GPL/openjdk-29-ea+1_windows-x64_bin.zip",
+        "sha256": "b251b41282eefe9f7634a229a96416a186d0aec4049a6ea868ef970eb3df57bc"
+      }
+    },
+    "variants": [
+      "oraclelinux10",
+      "oraclelinux9",
+      "trixie",
+      "slim-trixie",
+      "bookworm",
+      "slim-bookworm",
+      "windows/windowsservercore-ltsc2025",
+      "windows/windowsservercore-ltsc2022",
+      "windows/nanoserver-ltsc2025",
+      "windows/nanoserver-ltsc2022"
+    ]
   }
 }

@@ -33,9 +33,9 @@ RUN $newPath = ('{0}\bin;{1}' -f $env:JAVA_HOME, $env:PATH); \
 # >
 # > Java Development Kit builds, from Oracle
 # >
-ENV JAVA_VERSION 29-ea+2
-ENV JAVA_URL https://download.java.net/java/early_access/jdk29/2/GPL/openjdk-29-ea+2_windows-x64_bin.zip
-ENV JAVA_SHA256 7c0611f4248c348fae683ccd9fc0caa1a472c80f749e535da3a6572290941fca
+ENV JAVA_VERSION 29-ea+3
+ENV JAVA_URL https://download.java.net/java/early_access/jdk29/3/GPL/openjdk-29-ea+3_windows-x64_bin.zip
+ENV JAVA_SHA256 04287a3dcb7ff722bbbb81d049fb8284a454db9f7ffb33313cb49673762749d5
 
 RUN Write-Host ('Downloading {0} ...' -f $env:JAVA_URL); \
 	[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; \
